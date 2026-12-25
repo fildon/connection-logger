@@ -4,7 +4,7 @@ A simple template repository for setting up React/TypeScript projects.
 
 Renders the classic counter component to demonstrate proof of concept.
 
-Deployed build output at [react-ts-starter](https://fildon.me/react-ts-starter/).
+Deployed build output at [react-ts-starter](https://rupertmckay.com/react-ts-starter/).
 
 ## Features
 
